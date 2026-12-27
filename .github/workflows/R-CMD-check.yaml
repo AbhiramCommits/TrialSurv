@@ -22,7 +22,7 @@ jobs:
           use-public-rspm: true
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::rcmdcheck, any::covr, any::lintr, any::styler
+          extra-packages: any::rcmdcheck, any::testthat, any::covr, any::lintr, any::styler
           needs: check
           dependencies: '"hard"'
       - uses: r-lib/actions/check-r-package@v2
@@ -41,7 +41,7 @@ jobs:
           use-public-rspm: true
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::lintr, any::styler, any::covr
+          extra-packages: any::testthat, any::lintr, any::styler, any::covr
           dependencies: '"hard"'
       - name: Lint
         run: |
