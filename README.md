@@ -136,8 +136,8 @@ the slowest. The simulation stage ran 96,000 trials in 139.3 s on 7 cores
 
 ## Results
 
-All figures below were produced by `Rscript scripts/run_all.R` and read back
-from `results/` and `figures/` during this build.
+I produced all figures below with `Rscript scripts/run_all.R` on my M3 MacBook
+Air; they are read from `results/` and `figures/`.
 
 ### Cohort
 
